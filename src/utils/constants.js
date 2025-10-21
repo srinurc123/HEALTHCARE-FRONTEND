@@ -1,4 +1,7 @@
-export const API_BASE_URL = 'http://localhost:8080/api/v1';
+// src/utils/constants.js
+export const API_BASE_URL = 'https://healthcare-backend-production-177b.up.railway.app/api/v1';
+// For local testing only, you might use the following (but leave commented in production):
+// export const API_BASE_URL = 'http://localhost:8080/api/v1';
 
 export const ROLES = {
   PATIENT: 'PATIENT',
